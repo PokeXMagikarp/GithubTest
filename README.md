@@ -7,7 +7,7 @@ how to make a pull request to your local computer:
 
 
 how to push changes onto a branch:
-1.git add .
+1. git add .
 2. git commit -m "comment"
 
 to check status type "git status"
