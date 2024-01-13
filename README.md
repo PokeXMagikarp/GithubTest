@@ -15,6 +15,12 @@ How to push changes onto a branch:
 
 To check status type "git status"
 
+to write messages in gitbash:
+1. press i (i for insert)
+2. write your merge message
+3. press esc (escape)
+4. write :wq (write & quit)
+5. then press enter
 
 If further guidence on pulling files from git and pushing changes is needed here is a video tutorial:
 https://www.youtube.com/watch?v=z8CYDyFqzp0
