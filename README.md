@@ -9,6 +9,9 @@ How to make a pull request to your local computer:
 How to push changes onto a branch:
 1. git add .
 2. git commit -m "comment"
+3. git remote add origin [link from github]
+4. git remote -v
+5. git push -u origin master
 
 To check status type "git status"
 
