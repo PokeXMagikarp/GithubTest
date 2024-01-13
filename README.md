@@ -13,6 +13,11 @@ How to push changes onto a branch:
 4. git remote -v
 5. git push -u origin main
 
+how to merge two branches:
+1. git checkout main #to switch to main branch
+2. git merge master #this will merge the master branch with the main branch
+
+
 To check status type "git status"
 
 
