@@ -1,17 +1,17 @@
 # GithubTest
-how to make a pull request to your local computer:
-1. install gitbash
-2. go to directory where you want local clone to be made and open git bash here
+How to make a pull request to your local computer:
+1. Install gitbash
+2. Go to directory where you want local clone to be made and open git bash here
 3. git init # this will create a local repository in the selected directory
 4. git pull [link from github]
 
 
-how to push changes onto a branch:
+How to push changes onto a branch:
 1. git add .
 2. git commit -m "comment"
 
-to check status type "git status"
+To check status type "git status"
 
 
-if further guidence on pulling files from git and pushing changes is needed here is a video tutorial:
+If further guidence on pulling files from git and pushing changes is needed here is a video tutorial:
 https://www.youtube.com/watch?v=z8CYDyFqzp0
