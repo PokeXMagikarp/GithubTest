@@ -3,8 +3,9 @@ How to make a pull request to your local computer:
 1. Install gitbash
 2. Go to directory where you want local clone to be made and open git bash here
 3. git init # this will create a local repository in the selected directory
-4. git remote add origin [link from github]
-5. git pull origin [name of branch]
+4. git branch -m main # this will ensure your on the main branch. sometimes it defaults to master
+5. git remote add origin [link from github]
+6. git pull origin [name of branch]
 
 How to push changes onto a branch:
 1. git add .
